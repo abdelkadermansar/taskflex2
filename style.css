@@ -1,0 +1,38 @@
+.parent{
+    background-color: palevioletred;
+    color: blue;
+    padding: 30px;
+    display: flex;
+    border-radius: 6px;
+    height: 150px;
+}
+.child{
+    background-color: antiquewhite;
+    margin: 5px;
+    padding: 10px;
+
+}
+.bottom-right{
+    justify-content: end;
+    align-items: end;
+}
+.center-center{
+    justify-content: center;
+    align-items: center;
+}
+.bottom-center{
+    justify-content: center;
+    align-items: end;
+}
+.top-left{
+    justify-content: start;
+    align-items: start;
+}
+.top-center{
+    justify-content: center;
+    align-items: baseline;
+}
+.middle-right{
+    justify-content: end;
+    align-items: center;
+}
